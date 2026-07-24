@@ -1,0 +1,14 @@
+# Local-only metadata — never pushed
+DETAILS.md
+
+# Rust build output
+/target
+
+# Env / editor / OS
+.env
+.env.*
+!.env.example
+.DS_Store
+*.swp
+.idea/
+.vscode/

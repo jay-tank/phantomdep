@@ -1,0 +1,24 @@
+[package]
+name = "phantomdep"
+version = "0.1.0"
+edition = "2021"
+description = "Catch hallucinated / phantom dependencies (slopsquatting) — flags packages in your code and manifests that don't exist in the registry or look like typosquats."
+license = "MIT"
+authors = ["Jay Tank <tankjai24@gmail.com>"]
+repository = "https://github.com/jay-tank/phantomdep"
+readme = "README.md"
+keywords = ["slopsquatting", "supply-chain", "security", "dependencies", "cli"]
+categories = ["command-line-utilities", "development-tools"]
+
+[[bin]]
+name = "phantomdep"
+path = "src/main.rs"
+
+[dependencies]
+ureq = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+strip = true
+lto = true
