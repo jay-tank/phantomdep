@@ -1,0 +1,4 @@
+requests==2.31.0
+flask
+reqests
+super-ai-helper-9000
